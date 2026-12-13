@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+	color: pink;
+}
+
+input, button {
+    width: 90%;
+    padding: 8px;
+    margin-top: 10px;
+	
+}
+
+button {
+    background-color: pink;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+h2{
+	color: deeppink;
+}
+h2, #resultado{
+	color: deeppink;
+}
